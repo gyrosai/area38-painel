@@ -2,8 +2,8 @@
   "ciclo": "2026-Q4",
   "inicio": "2026-10-01",
   "fim": "2026-12-31",
-  "dias_restantes": 33,
-  "atualizado_em": "2026-11-28T23:00:15",
+  "dias_restantes": 32,
+  "atualizado_em": "2026-11-29T07:03:52",
   "faixas": [
     {
       "nome": "Ouro",
@@ -165,35 +165,35 @@
       "nome": "Maycon",
       "faixa": "Ouro",
       "desde": "2026-11-16",
-      "dias": 12
+      "dias": 13
     },
     {
       "codigo": "4",
       "nome": "Thalles",
       "faixa": "Prata",
       "desde": "2026-11-13",
-      "dias": 15
+      "dias": 16
     },
     {
       "codigo": "2",
       "nome": "Maycon",
       "faixa": "Prata",
       "desde": "2026-11-05",
-      "dias": 23
+      "dias": 24
     },
     {
       "codigo": "4",
       "nome": "Thalles",
       "faixa": "Bronze",
       "desde": "2026-11-04",
-      "dias": 24
+      "dias": 25
     },
     {
       "codigo": "2",
       "nome": "Maycon",
       "faixa": "Bronze",
       "desde": "2026-10-26",
-      "dias": 33
+      "dias": 34
     }
   ],
   "resumo": {
