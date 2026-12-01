@@ -2,8 +2,8 @@
   "ciclo": "2026-Q4",
   "inicio": "2026-10-01",
   "fim": "2026-12-31",
-  "dias_restantes": 32,
-  "atualizado_em": "2026-11-29T23:00:19",
+  "dias_restantes": 30,
+  "atualizado_em": "2026-12-01T12:10:56",
   "faixas": [
     {
       "nome": "Ouro",
@@ -61,13 +61,13 @@
       "nome_completo": "Maycon Alves Barbosa",
       "iniciais": "M",
       "posicao": 1,
-      "pontos": 3720,
+      "pontos": 3900,
       "faixa": "Ouro",
       "pct_comissao": 38,
       "trava_receita": false,
       "faixa_sem_trava": "Ouro",
       "movimento": 0,
-      "ganho_semana": 120,
+      "ganho_semana": 180,
       "proxima_faixa": null,
       "detalhe": [
         {
@@ -81,8 +81,8 @@
         },
         {
           "criterio": "Cadastro no CRM",
-          "qtd": 27,
-          "pontos": 3060
+          "qtd": 30,
+          "pontos": 3240
         }
       ]
     },
@@ -165,41 +165,41 @@
       "nome": "Maycon",
       "faixa": "Ouro",
       "desde": "2026-11-16",
-      "dias": 13
+      "dias": 15
     },
     {
       "codigo": "4",
       "nome": "Thalles",
       "faixa": "Prata",
       "desde": "2026-11-13",
-      "dias": 16
+      "dias": 18
     },
     {
       "codigo": "2",
       "nome": "Maycon",
       "faixa": "Prata",
       "desde": "2026-11-05",
-      "dias": 24
+      "dias": 26
     },
     {
       "codigo": "4",
       "nome": "Thalles",
       "faixa": "Bronze",
       "desde": "2026-11-04",
-      "dias": 25
+      "dias": 27
     },
     {
       "codigo": "2",
       "nome": "Maycon",
       "faixa": "Bronze",
       "desde": "2026-10-26",
-      "dias": 34
+      "dias": 36
     }
   ],
   "resumo": {
     "corretores": 4,
     "em_faixa": 2,
-    "total_pontos": 6720,
+    "total_pontos": 6900,
     "tem_historico": true
   }
 }
