@@ -3,7 +3,7 @@
   "inicio": "2026-10-01",
   "fim": "2026-12-31",
   "dias_restantes": 30,
-  "atualizado_em": "2026-12-01T12:24:30",
+  "atualizado_em": "2026-12-01T23:34:54",
   "faixas": [
     {
       "nome": "Ouro",
@@ -201,6 +201,8 @@
     "em_faixa": 2,
     "total_pontos": 6900,
     "tem_historico": true,
-    "leituras_parciais": []
+    "leituras_parciais": [
+      "captacoes"
+    ]
   }
 }
