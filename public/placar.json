@@ -2,8 +2,8 @@
   "ciclo": "2026-Q4",
   "inicio": "2026-10-01",
   "fim": "2026-12-31",
-  "dias_restantes": 29,
-  "atualizado_em": "2026-12-02T23:43:50",
+  "dias_restantes": 28,
+  "atualizado_em": "2026-12-03T10:28:33",
   "faixas": [
     {
       "nome": "Ouro",
@@ -61,7 +61,7 @@
       "nome_completo": "Maycon Alves Barbosa",
       "iniciais": "M",
       "posicao": 1,
-      "pontos": 3900,
+      "pontos": 5740,
       "faixa": "Ouro",
       "pct_comissao": 38,
       "trava_receita": false,
@@ -72,9 +72,9 @@
       "detalhe": [
         {
           "criterio": "Receita gerada",
-          "qtd": 1,
-          "pontos": 660,
-          "reais": 13200.0,
+          "qtd": 5,
+          "pontos": 2500,
+          "reais": 50000.0,
           "excecoes": [
             "exceção: Decisao da diretoria em 26/11/2026: receita de 01/10 (negocio 598, Maycon) pontua pela regua nova (R$ 20 = 1 pt)."
           ]
@@ -118,7 +118,7 @@
       "nome_completo": "Peres Campos",
       "iniciais": "R",
       "posicao": 3,
-      "pontos": 360,
+      "pontos": 710,
       "faixa": null,
       "pct_comissao": null,
       "trava_receita": false,
@@ -127,7 +127,7 @@
       "ganho_semana": 0,
       "proxima_faixa": {
         "faixa": "Bronze",
-        "faltam": 640,
+        "faltam": 290,
         "pct": 27
       },
       "detalhe": [
@@ -135,6 +135,12 @@
           "criterio": "Cadastro no CRM",
           "qtd": 3,
           "pontos": 360
+        },
+        {
+          "criterio": "Receita gerada",
+          "qtd": 1,
+          "pontos": 350,
+          "reais": 7000.0
         }
       ]
     },
@@ -165,44 +171,42 @@
       "nome": "Maycon",
       "faixa": "Ouro",
       "desde": "2026-11-16",
-      "dias": 16
+      "dias": 17
     },
     {
       "codigo": "4",
       "nome": "Thalles",
       "faixa": "Prata",
       "desde": "2026-11-13",
-      "dias": 19
+      "dias": 20
     },
     {
       "codigo": "2",
       "nome": "Maycon",
       "faixa": "Prata",
       "desde": "2026-11-05",
-      "dias": 27
+      "dias": 28
     },
     {
       "codigo": "4",
       "nome": "Thalles",
       "faixa": "Bronze",
       "desde": "2026-11-04",
-      "dias": 28
+      "dias": 29
     },
     {
       "codigo": "2",
       "nome": "Maycon",
       "faixa": "Bronze",
       "desde": "2026-10-26",
-      "dias": 37
+      "dias": 38
     }
   ],
   "resumo": {
     "corretores": 4,
     "em_faixa": 2,
-    "total_pontos": 6900,
+    "total_pontos": 9090,
     "tem_historico": true,
-    "leituras_parciais": [
-      "captacoes"
-    ]
+    "leituras_parciais": []
   }
 }
