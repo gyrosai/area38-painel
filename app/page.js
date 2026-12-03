@@ -186,7 +186,14 @@ export default function Painel() {
 
 function Topo({ dados, agora, erro }) {
   const estado = estadoDoDado(dados.atualizado_em);
-  const alerta = erro || estado.cor === "alerta";
+  // Leituras que o motor nao conseguiu completar nesta rodada (API do Loft
+  // lenta). O placar foi publicado com o que veio; a TV precisa dizer isso.
+  const parciais = dados.resumo?.leituras_parciais || [];
+  const NOME_LEITURA = { captacoes: "captações", atividades: "reuniões", leads: "cadastros", planilha: "receitas da planilha" };
+  const textoParcial = parciais.length
+    ? ` · leitura parcial: ${parciais.map((x) => NOME_LEITURA[x] || x).join(", ")}`
+    : "";
+  const alerta = erro || estado.cor === "alerta" || parciais.length > 0;
   return (
     <header style={S.topo}>
       <div className="gx-16" style={S.marcaBloco}>
@@ -210,7 +217,7 @@ function Topo({ dados, agora, erro }) {
         <div style={{ ...S.status, color: alerta ? "#D97706" : "#15803D" }}>
           {alerta && <span style={S.pontoAlerta} />}
           {erro ? "sem conexão · " : ""}
-          {estado.texto} · {horaDe(dados.atualizado_em)}
+          {estado.texto} · {horaDe(dados.atualizado_em)}{textoParcial}
         </div>
       </div>
     </header>
