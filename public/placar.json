@@ -2,8 +2,8 @@
   "ciclo": "2026-Q4",
   "inicio": "2026-10-01",
   "fim": "2026-12-31",
-  "dias_restantes": 23,
-  "atualizado_em": "2026-12-08T12:13:24",
+  "dias_restantes": 22,
+  "atualizado_em": "2026-12-09T09:56:05",
   "faixas": [
     {
       "nome": "Ouro",
@@ -61,20 +61,20 @@
       "nome_completo": "Maycon Alves Barbosa",
       "iniciais": "M",
       "posicao": 1,
-      "pontos": 5740,
+      "pontos": 6110,
       "faixa": "Ouro",
       "pct_comissao": 38,
       "trava_receita": false,
       "faixa_sem_trava": "Ouro",
       "movimento": 0,
-      "ganho_semana": 0,
+      "ganho_semana": 370,
       "proxima_faixa": null,
       "detalhe": [
         {
           "criterio": "Receita gerada",
-          "qtd": 5,
-          "pontos": 2500,
-          "reais": 50000.0,
+          "qtd": 6,
+          "pontos": 2870,
+          "reais": 57400.0,
           "excecoes": [
             "exceção: Decisao da diretoria em 26/11/2026: receita de 01/10 (negocio 598, Maycon) pontua pela regua nova (R$ 20 = 1 pt)."
           ]
@@ -171,41 +171,41 @@
       "nome": "Maycon",
       "faixa": "Ouro",
       "desde": "2026-11-16",
-      "dias": 22
+      "dias": 23
     },
     {
       "codigo": "4",
       "nome": "Thalles",
       "faixa": "Prata",
       "desde": "2026-11-13",
-      "dias": 25
+      "dias": 26
     },
     {
       "codigo": "2",
       "nome": "Maycon",
       "faixa": "Prata",
       "desde": "2026-11-05",
-      "dias": 33
+      "dias": 34
     },
     {
       "codigo": "4",
       "nome": "Thalles",
       "faixa": "Bronze",
       "desde": "2026-11-04",
-      "dias": 34
+      "dias": 35
     },
     {
       "codigo": "2",
       "nome": "Maycon",
       "faixa": "Bronze",
       "desde": "2026-10-26",
-      "dias": 43
+      "dias": 44
     }
   ],
   "resumo": {
     "corretores": 4,
     "em_faixa": 2,
-    "total_pontos": 9090,
+    "total_pontos": 9460,
     "tem_historico": true,
     "leituras_parciais": []
   }
