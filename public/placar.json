@@ -3,7 +3,7 @@
   "inicio": "2026-10-01",
   "fim": "2026-12-31",
   "dias_restantes": 19,
-  "atualizado_em": "2026-12-12T00:00:29",
+  "atualizado_em": "2026-12-12T13:45:01",
   "faixas": [
     {
       "nome": "Ouro",
@@ -58,7 +58,7 @@
     {
       "codigo": "2",
       "nome": "Maycon",
-      "nome_completo": "Maycon Alves Barbosa",
+      "nome_completo": "Maycon",
       "iniciais": "M",
       "posicao": 1,
       "pontos": 6110,
@@ -89,7 +89,7 @@
     {
       "codigo": "4",
       "nome": "Thalles",
-      "nome_completo": "Felicissimo Thalles de Melho Sousa",
+      "nome_completo": "Thalles",
       "iniciais": "T",
       "posicao": 2,
       "pontos": 2640,
@@ -111,58 +111,6 @@
           "pontos": 2640
         }
       ]
-    },
-    {
-      "codigo": "45",
-      "nome": "Roseanne",
-      "nome_completo": "Peres Campos",
-      "iniciais": "R",
-      "posicao": 3,
-      "pontos": 710,
-      "faixa": null,
-      "pct_comissao": null,
-      "trava_receita": false,
-      "faixa_sem_trava": null,
-      "movimento": 0,
-      "ganho_semana": 0,
-      "proxima_faixa": {
-        "faixa": "Bronze",
-        "faltam": 290,
-        "pct": 27
-      },
-      "detalhe": [
-        {
-          "criterio": "Cadastro no CRM",
-          "qtd": 3,
-          "pontos": 360
-        },
-        {
-          "criterio": "Receita gerada",
-          "qtd": 1,
-          "pontos": 350,
-          "reais": 7000.0
-        }
-      ]
-    },
-    {
-      "codigo": "31",
-      "nome": "Thales",
-      "nome_completo": "Ulhoa Cabral de Sá",
-      "iniciais": "T",
-      "posicao": 4,
-      "pontos": 0,
-      "faixa": null,
-      "pct_comissao": null,
-      "trava_receita": false,
-      "faixa_sem_trava": null,
-      "movimento": 0,
-      "ganho_semana": 0,
-      "proxima_faixa": {
-        "faixa": "Bronze",
-        "faltam": 1000,
-        "pct": 27
-      },
-      "detalhe": []
     }
   ],
   "conquistas": [
@@ -203,9 +151,9 @@
     }
   ],
   "resumo": {
-    "corretores": 4,
+    "corretores": 2,
     "em_faixa": 2,
-    "total_pontos": 9460,
+    "total_pontos": 8750,
     "tem_historico": true,
     "leituras_parciais": []
   }
