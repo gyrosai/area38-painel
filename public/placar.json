@@ -3,7 +3,7 @@
   "inicio": "2026-10-01",
   "fim": "2026-12-29",
   "dias_restantes": 0,
-  "atualizado_em": "2026-12-29T11:12:54",
+  "atualizado_em": "2026-12-29T13:45:43",
   "faixas": [
     {
       "nome": "Ouro",
@@ -61,7 +61,7 @@
       "nome_completo": "Maycon Alves Barbosa",
       "iniciais": "M",
       "posicao": 1,
-      "pontos": 6110,
+      "pontos": 6350,
       "faixa": "Ouro",
       "pct_comissao": 38,
       "trava_receita": false,
@@ -83,6 +83,14 @@
           "criterio": "Cadastro no CRM",
           "qtd": 30,
           "pontos": 3240
+        },
+        {
+          "criterio": "Vídeo semanal",
+          "qtd": 2,
+          "pontos": 240,
+          "excecoes": [
+            "exceção: Video do Maycon gravado em 17/11/2026, dia em que o criterio entrou em vigor; a semana do ato comeca em 16/11, por isso a regra de 17/11 e aplicada explicitamente."
+          ]
         }
       ]
     },
@@ -92,7 +100,7 @@
       "nome_completo": "Felicissimo Thalles de Melho Sousa",
       "iniciais": "T",
       "posicao": 2,
-      "pontos": 2640,
+      "pontos": 2760,
       "faixa": "Prata",
       "pct_comissao": 32,
       "trava_receita": false,
@@ -101,7 +109,7 @@
       "ganho_semana": 0,
       "proxima_faixa": {
         "faixa": "Ouro",
-        "faltam": 360,
+        "faltam": 240,
         "pct": 38
       },
       "detalhe": [
@@ -109,6 +117,11 @@
           "criterio": "Cadastro no CRM",
           "qtd": 24,
           "pontos": 2640
+        },
+        {
+          "criterio": "Vídeo semanal",
+          "qtd": 1,
+          "pontos": 120
         }
       ]
     },
@@ -185,7 +198,7 @@
   "resumo": {
     "corretores": 3,
     "em_faixa": 2,
-    "total_pontos": 9460,
+    "total_pontos": 9820,
     "tem_historico": true,
     "leituras_parciais": []
   }
