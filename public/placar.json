@@ -1,9 +1,9 @@
 {
   "ciclo": "2026-Q4",
   "inicio": "2026-10-01",
-  "fim": "2026-12-31",
-  "dias_restantes": 3,
-  "atualizado_em": "2026-12-28T17:35:20",
+  "fim": "2026-12-29",
+  "dias_restantes": 0,
+  "atualizado_em": "2026-12-29T11:12:54",
   "faixas": [
     {
       "nome": "Ouro",
@@ -143,26 +143,6 @@
           "reais": 7000.0
         }
       ]
-    },
-    {
-      "codigo": "31",
-      "nome": "Thales",
-      "nome_completo": "Ulhoa Cabral de Sá",
-      "iniciais": "T",
-      "posicao": 4,
-      "pontos": 0,
-      "faixa": null,
-      "pct_comissao": null,
-      "trava_receita": false,
-      "faixa_sem_trava": null,
-      "movimento": 0,
-      "ganho_semana": 0,
-      "proxima_faixa": {
-        "faixa": "Bronze",
-        "faltam": 1000,
-        "pct": 27
-      },
-      "detalhe": []
     }
   ],
   "conquistas": [
@@ -171,39 +151,39 @@
       "nome": "Maycon",
       "faixa": "Ouro",
       "desde": "2026-11-16",
-      "dias": 42
+      "dias": 43
     },
     {
       "codigo": "4",
       "nome": "Thalles",
       "faixa": "Prata",
       "desde": "2026-11-13",
-      "dias": 45
+      "dias": 46
     },
     {
       "codigo": "2",
       "nome": "Maycon",
       "faixa": "Prata",
       "desde": "2026-11-05",
-      "dias": 53
+      "dias": 54
     },
     {
       "codigo": "4",
       "nome": "Thalles",
       "faixa": "Bronze",
       "desde": "2026-11-04",
-      "dias": 54
+      "dias": 55
     },
     {
       "codigo": "2",
       "nome": "Maycon",
       "faixa": "Bronze",
       "desde": "2026-10-26",
-      "dias": 63
+      "dias": 64
     }
   ],
   "resumo": {
-    "corretores": 4,
+    "corretores": 3,
     "em_faixa": 2,
     "total_pontos": 9460,
     "tem_historico": true,
